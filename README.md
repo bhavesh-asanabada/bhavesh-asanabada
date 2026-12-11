@@ -5,7 +5,7 @@
 </em></p> -->
 
 <!-- [![Twitter: ThaiiBraga](https://img.shields.io/twitter/follow/ThaiiBraga?style=social)](https://twitter.com/ThaiiBraga) -->
-[![Linkedin: bhavesh-asana](https://img.shields.io/badge/-bhavesh-\-asana-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/bhavesh-asana/)](https://www.linkedin.com/in/bhavesh-asana/)
+[![Linkedin: bhavesh-asanabada](https://img.shields.io/badge/-bhavesh-\-asanabada-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/bhavesh-asanabada/)](https://www.linkedin.com/in/bhavesh-asanabada/)
 [![GitHub bhavesh-asanabada](https://img.shields.io/github/followers/bhavesh-asanabada?label=follow&style=social)](https://github.com/bhavesh-asanabada)
 
 
